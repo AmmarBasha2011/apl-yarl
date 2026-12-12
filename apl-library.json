@@ -1,0 +1,20 @@
+{
+  "name": "yarl",
+  "package": "yarl",
+  "version": "1.0.0",
+  "title": "مكتبة yarl للغة APL",
+  "description": "مكتبة yarl للغة APL. كلمات عربية للغة APL تلف حزمة yarl.",
+  "entry": "yarl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "yarl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "yarl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-yarl"
+}
